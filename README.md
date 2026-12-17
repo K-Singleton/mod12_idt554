@@ -1,9 +1,18 @@
-Repository for the Fall 2026 IDT554 Web Development and Design course.
+# Module #12 Assignment: GitHub Hello World Repository
 
-Course Description: Introduces students to the Document Object Model, which is the conceptual framework for building web applications. Students will acquire proficiency in HTML and CSS, and they will be introduced to JavaScript. Web design principles and accessibility standards are also studied. By the end of the course, students will be able to design and develop a basic microsite that is responsive and accessible.
+## Assignment Overview  
 
-Course Overview: This class provides a comprehensive exploration of modern web technologies, equipping students with the skills to create responsive, accessible, and dynamic websites. The course covers foundational topics including HTML, CSS, and JavaScript, and gradually advances to utilizing frameworks and libraries. Critical concepts like web accessibility, performance optimization, and deployment will also be incorporated. Assignments and projects ensure hands-on application of the concepts learned, fostering a deep understanding of both technical and design principles.
+Complete the GitHub Hello World exercise (following the guidelines provided in the Assignment Details) to learn GitHub essentials including creating a repository, creating a branch, and committing changes. Submit the link to your Hello World repository within the assignment area in this module.
 
-Start Date: August 31, 2026
+## Assignment Details
 
-End Date: December 17, 2026
+In the assignment area in this module, you will be submitting the link to your GitHub repository that was created as part of the  GitHub Hello World exercise. When creating your GitHub repository, please
+
+1. Create an account on GitHub (if you do not already have one).
+2. Complete all of the steps in the tutorial.
+   1. Create a Repository  
+   2. Create a Branch  
+   3. Make and Commit Changes  
+   4. Open a Pull Request  
+   5. Merge Your Pull Request
+3. Submit the link to your GitHub repository
